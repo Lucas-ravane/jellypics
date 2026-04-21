@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JellyPics – Politique de confidentialité</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 780px;
+      margin: 40px auto;
+      padding: 0 20px;
+      color: #222;
+      line-height: 1.7;
+    }
+    h1 { font-size: 1.8rem; margin-bottom: 4px; }
+    h2 { font-size: 1.2rem; margin-top: 2rem; color: #333; }
+    p, li { font-size: 0.97rem; }
+    ul { padding-left: 1.4rem; }
+    .date { color: #666; font-size: 0.9rem; margin-bottom: 2rem; }
+    a { color: #0066cc; }
+    footer { margin-top: 3rem; font-size: 0.85rem; color: #999; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+
+<h1>Politique de confidentialité — JellyPics</h1>
+<p class="date">Dernière mise à jour : avril 2025</p>
+
+<h2>1. Présentation</h2>
+<p>
+  JellyPics est une application de galerie photo et vidéo personnelle qui se connecte
+  à votre propre serveur Jellyfin. Elle est développée et maintenue par Lucas Ravane
+  (ci-après « le développeur »).
+</p>
+<p>
+  Cette politique explique quelles données sont utilisées, comment elles le sont, et
+  confirme qu'aucune donnée personnelle n'est collectée ni transmise à des tiers.
+</p>
+
+<h2>2. Données traitées localement</h2>
+<p>JellyPics traite les informations suivantes, <strong>exclusivement sur votre appareil</strong> :</p>
+<ul>
+  <li><strong>Adresse du serveur Jellyfin</strong> (URL) — stockée en local dans le stockage sécurisé de l'appareil.</li>
+  <li><strong>Identifiants de connexion</strong> (nom d'utilisateur, token d'accès Jellyfin) — stockés de manière chiffrée dans le stockage sécurisé de l'appareil (flutter_secure_storage). Votre mot de passe n'est jamais conservé après l'authentification.</li>
+  <li><strong>Photos et vidéos locales</strong> — lues pour affichage et import optionnel vers votre serveur. Elles ne quittent jamais votre appareil sans votre action explicite.</li>
+  <li><strong>Préférences de l'application</strong> (langue, dossiers exclus, etc.) — stockées localement via SharedPreferences.</li>
+  <li><strong>Cache d'images</strong> — les miniatures provenant de votre serveur Jellyfin sont mises en cache localement pour améliorer les performances. Ce cache peut être effacé depuis les paramètres.</li>
+</ul>
+
+<h2>3. Communications réseau</h2>
+<p>
+  JellyPics communique <strong>uniquement avec le serveur Jellyfin que vous avez vous-même configuré</strong>.
+  Aucune requête n'est envoyée vers des serveurs tiers, des services d'analyse, des
+  plateformes publicitaires ou des services de télémétrie.
+</p>
+<p>
+  En cas d'import de fichiers, vos photos/vidéos sont envoyées directement de votre
+  appareil vers votre serveur Jellyfin, sans passer par aucun intermédiaire.
+</p>
+
+<h2>4. Aucune collecte de données personnelles</h2>
+<p>Le développeur :</p>
+<ul>
+  <li>ne collecte aucune donnée personnelle vous concernant ;</li>
+  <li>n'a pas accès à votre serveur Jellyfin, à vos fichiers, ni à vos identifiants ;</li>
+  <li>n'utilise aucun outil d'analyse ou de suivi (Google Analytics, Firebase, Sentry, etc.) ;</li>
+  <li>ne partage, vend ni transmet aucune donnée à des tiers.</li>
+</ul>
+
+<h2>5. Permissions requises</h2>
+<ul>
+  <li><strong>Accès aux fichiers médias</strong> — pour afficher la galerie locale et permettre l'import vers Jellyfin.</li>
+  <li><strong>Accès à Internet / réseau local</strong> — pour se connecter à votre serveur Jellyfin.</li>
+  <li><strong>Stockage (téléchargements)</strong> — pour sauvegarder des fichiers dans le dossier Téléchargements à votre demande.</li>
+</ul>
+<p>Ces permissions ne sont utilisées qu'aux fins décrites ci-dessus et jamais en arrière-plan sans votre action.</p>
+
+<h2>6. Sécurité</h2>
+<p>
+  Les identifiants sont stockés via les mécanismes de sécurité natifs de chaque
+  plateforme (Credential Manager sur Windows, Keychain sur iOS/macOS, Keystore sur Android).
+  Les communications avec votre serveur utilisent le protocole que vous avez configuré
+  (HTTP ou HTTPS selon votre installation de Jellyfin).
+</p>
+
+<h2>7. Données des mineurs</h2>
+<p>
+  JellyPics est une application de gestion de galerie personnelle destinée aux adultes.
+  Elle ne collecte aucune donnée et ne présente aucun risque spécifique pour les mineurs.
+</p>
+
+<h2>8. Modifications de cette politique</h2>
+<p>
+  En cas de modification substantielle de cette politique, la date de mise à jour sera
+  actualisée. Les utilisateurs peuvent consulter la version en vigueur à tout moment
+  à l'adresse indiquée dans la fiche du Microsoft Store.
+</p>
+
+<h2>9. Contact</h2>
+<p>
+  Pour toute question relative à cette politique de confidentialité, vous pouvez
+  contacter le développeur sur le discord : https://discord.gg/66yr3avD</a>
+</p>
+
+<hr />
+
+<h1 lang="en">Privacy Policy — JellyPics</h1>
+<p class="date">Last updated: April 2025</p>
+
+<h2>1. Overview</h2>
+<p>
+  JellyPics is a personal photo and video gallery application that connects to your
+  own Jellyfin server. It is developed and maintained by Lucas Ravane (the "developer").
+</p>
+<p>
+  This policy explains what data is used, how it is used, and confirms that no personal
+  data is collected or transmitted to any third party.
+</p>
+
+<h2>2. Data processed locally</h2>
+<p>JellyPics processes the following information <strong>exclusively on your device</strong>:</p>
+<ul>
+  <li><strong>Jellyfin server address</strong> (URL) — stored locally in the device's secure storage.</li>
+  <li><strong>Login credentials</strong> (username, Jellyfin access token) — stored in encrypted form using the device's secure storage (flutter_secure_storage). Your password is never retained after authentication.</li>
+  <li><strong>Local photos and videos</strong> — read for display and optional import to your server. They never leave your device without your explicit action.</li>
+  <li><strong>App preferences</strong> (language, excluded folders, etc.) — stored locally via SharedPreferences.</li>
+  <li><strong>Image cache</strong> — thumbnails from your Jellyfin server are cached locally for performance. This cache can be cleared from the app settings.</li>
+</ul>
+
+<h2>3. Network communications</h2>
+<p>
+  JellyPics communicates <strong>only with the Jellyfin server you have configured</strong>.
+  No requests are sent to third-party servers, analytics platforms, advertising services,
+  or telemetry services.
+</p>
+<p>
+  When importing files, your photos/videos are sent directly from your device to your
+  Jellyfin server, without going through any intermediary.
+</p>
+
+<h2>4. No personal data collection</h2>
+<p>The developer:</p>
+<ul>
+  <li>does not collect any personal data about you;</li>
+  <li>has no access to your Jellyfin server, your files, or your credentials;</li>
+  <li>does not use any analytics or tracking tools (Google Analytics, Firebase, Sentry, etc.);</li>
+  <li>does not share, sell, or transmit any data to third parties.</li>
+</ul>
+
+<h2>5. Required permissions</h2>
+<ul>
+  <li><strong>Media file access</strong> — to display the local gallery and allow import to Jellyfin.</li>
+  <li><strong>Internet / local network access</strong> — to connect to your Jellyfin server.</li>
+  <li><strong>Storage (downloads)</strong> — to save files to the Downloads folder upon your request.</li>
+</ul>
+<p>These permissions are used only for the purposes described above and never in the background without your action.</p>
+
+<h2>6. Security</h2>
+<p>
+  Credentials are stored using each platform's native security mechanisms
+  (Credential Manager on Windows, Keychain on iOS/macOS, Keystore on Android).
+  Communications with your server use the protocol you configured
+  (HTTP or HTTPS depending on your Jellyfin setup).
+</p>
+
+<h2>7. Children's data</h2>
+<p>
+  JellyPics is a personal gallery management application intended for adults.
+  It collects no data and presents no specific risk to minors.
+</p>
+
+<h2>8. Changes to this policy</h2>
+<p>
+  If this policy is materially updated, the "last updated" date will be revised.
+  Users can consult the current version at any time at the address listed in the
+  Microsoft Store listing.
+</p>
+
+<h2>9. Contact</h2>
+<p>
+  For any questions regarding this privacy policy, you may contact the developer at: https://discord.gg/66yr3avD
+</p>
+
+<footer>JellyPics — © 2025 Lucas Ravane</footer>
+
+</body>
+</html>
